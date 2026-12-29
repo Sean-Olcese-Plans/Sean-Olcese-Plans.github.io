@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sean Olcese | GIS and Planning Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap">
+  <script src="skills.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="home-intro">
+      <img
+        class="home-portrait"
+        src="images/sean-olcese.jpg"
+        alt="Portrait of Sean Olcese"
+      >
+
+      <div class="home-intro-copy">
+        <h1>Sean Olcese</h1>
+        <p>
+          I’m a graduate planning student and research fellow at Rowan
+          University. I combine GIS, applied research, and community engagement
+          to help people make informed decisions about the places they live.
+        </p>
+
+        <p class="home-contact">
+          <a href="mailto:olcese48@rowan.edu">olcese48@rowan.edu</a>
+          <a href="https://www.linkedin.com/in/sean-olcese/">LinkedIn</a>
+        </p>
+
+        <nav class="home-links" aria-label="Portfolio sections">
+  	  <a href="#skills">Skills</a>
+	  <a href="#projects">Projects</a>
+  	  <a href="#writing">Publications and writing</a>
+  	  <a href="#recognition">Honors and recognition</a>
+	  <a href="#presentations">Presentations</a>
+	</nav>
+      </div>
+    </header>
+
+    <div class="home-background">
+      <section id="education">
+        <h2>Education</h2>
+
+        <h3 class="education-school">Rowan University</h3>
+        <p class="education-location">Glassboro, New Jersey</p>
+
+        <p>
+          <strong>M.S. Urban and Regional Planning</strong><br>
+          Expected August 2027
+        </p>
+
+        <p>
+          <strong>B.S. Geographic Information Science</strong><br>
+          May 2026<br>
+          Minors in Computer Science and Mathematics
+        </p>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+
+        <p>
+          <strong>Graduate Research Fellow</strong><br>
+          CARE Lab, Rowan University
+        </p>
+
+        <p>
+          I lead GIS analysis of how sea level rise could flood properties and
+          cut off road access in coastal New Jersey and Maryland.
+        </p>
+
+        <p>
+          I’ve also done community engagement through planning coursework and
+          earlier research on air quality and health disparities in Camden.
+        </p>
+
+        <p>
+          <strong>GIS Mentor</strong><br>
+          Rowan University
+        </p>
+
+        <p>
+          I tutor students and help them troubleshoot ArcGIS and QGIS workflows.
+        </p>
+      </section>
+    </div>
+
+    <section id="skills" class="portfolio-section">
+      <h2>Technical Skills</h2>
+
+      <div class="skills-grid">
+        <div>
+          <h3>GIS and mapping</h3>
+          <ul>
+            <li>ArcGIS Pro</li>
+            <li>ArcGIS Online</li>
+            <li>QGIS</li>
+            <li>ArcGIS StoryMaps</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Spatial analysis</h3>
+          <ul>
+            <li>Raster analysis and remote sensing</li>
+            <li>Network and accessibility analysis</li>
+            <li>Parcel analysis</li>
+            <li>Suitability modeling</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Planning and research</h3>
+          <ul>
+            <li>Community outreach and engagement</li>
+            <li>Research interviews</li>
+            <li>Land use and site evaluation</li>
+            <li>Technical reports and presentations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-strip" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">How I work</h2>
+
+      <div
+        id="skills-spotlight"
+        class="skills-spotlight"
+        aria-hidden="true"
+        hidden
+      >
+        <p id="current-skill" class="skill-word"></p>
+        <p id="current-skill-detail" class="skill-detail"></p>
+      </div>
+
+      <ul id="skills-list" class="skills-list" role="list">
+        <li>
+          <strong class="skill-word">Analysis</strong>
+          <p class="skill-detail">
+            I use spatial analysis to uncover patterns, test assumptions, and
+            build evidence communities can use.
+          </p>
+        </li>
+
+        <li>
+          <strong class="skill-word">Engagement</strong>
+          <p class="skill-detail">
+            I listen to residents, community partners, and planning practitioners.
+            What I hear helps me understand local priorities and ask better questions.
+          </p>
+        </li>
+
+        <li>
+          <strong class="skill-word">Results</strong>
+          <p class="skill-detail">
+            I turn research into clear maps and practical recommendations that
+            help people decide what to do next.
+          </p>
+        </li>
+      </ul>
+
+      <button id="toggle-skills" type="button" hidden>Show all</button>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Projects</h2>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>
+            <a href="projects/glassboro-complete-streets.html">
+              Glassboro Complete Streets Safety Project
+            </a>
+          </h3>
+	  <p class="entry-meta">Course project · Fall 2026</p>
+
+          <p>
+            Collaborated on community outreach to inform walking and bicycling
+            safety recommendations.
+          </p>
+
+          <img
+            src="images/glassboro-community-audit.png"
+            alt="Participants gathered for a community road safety audit presentation in Glassboro."
+          >
+        </article>
+
+        <article class="project-card">
+          <h3>
+            <a href="projects/washington-township-open-space-plan.html">
+              Washington Township Open Space Plan
+            </a>
+          </h3>
+	  <p class="entry-meta">Course project · Spring 2026</p>
+
+          <p>
+            Mapped preserved land and identified priorities for future conservation.
+          </p>
+
+          <img
+            src="images/washington-township-open-space.png"
+            alt="Map of Washington Township showing open space in green and farmland in yellow."
+          >
+        </article>
+
+        <article class="project-card">
+          <h3>
+            <a href="projects/walk-bayou.html">
+              Walk Bayou
+            </a>
+          </h3>
+	  <p class="entry-meta">Course project · Fall 2026</p>
+
+          <p>
+            Led a team developing a waterfront neighborhood concept connecting
+            housing, public space, and surrounding communities.
+          </p>
+
+          <img
+            src="images/walk-bayou-site-plan.png"
+            alt="Conceptual plan for a neighborhood and public park along Buffalo Bayou in Houston."
+          >
+        </article>
+
+        <article class="project-card">
+          <h3>
+            <a href="projects/slr-fiscal-vulnerability.html">
+              Sea Level Rise and Fiscal Vulnerability
+            </a>
+          </h3>
+
+          <p><strong>NSF-Funded Research · Ongoing · Preliminary findings</strong></p>
+
+          <p>
+            Analyzing coastal property exposure, disrupted road access,
+            and local preparedness in New Jersey and Maryland.
+          </p>
+
+          <img
+            src="images/slr-new-jersey-exposure.png"
+            alt="Preliminary map of inundation and road network isolation exposure in Southern New Jersey."
+          >
+        </article>
+        <article class="project-card">
+          <h3>
+            <a href="projects/chelsea-revamp.html">
+              Chelsea ReVAMP
+            </a>
+          </h3>
+	  <p class="entry-meta">Course project · Spring 2026</p>
+
+          <p>
+            Developed a GIS model to compare abandoned properties and
+            inform neighborhood reinvestment priorities.
+          </p>
+
+          <img
+            src="images/chelsea-revamp-results.png"
+            alt="Map of abandoned properties in Chelsea, Atlantic City, colored by their ReVAMP scores."
+          >
+        </article>
+
+        <article class="project-card">
+          <h3>
+            <a href="projects/finding-green-in-the-gaps.html">
+              Finding Green in the Gaps
+            </a>
+          </h3>
+	   <p class="entry-meta">Course project · Fall 2025</p>
+
+          <p>
+            Examined access to parks and green space through GIS analysis
+            and an interactive StoryMap.
+          </p>
+
+          <img
+            src="images/finding-green-preview.png"
+            alt="Park access analysis map showing park locations and shaded areas in Camden."
+            loading="lazy"
+          >
+        </article>
+	<article class="project-card">
+          <h3>
+            <a href="projects/hot-spots-and-green-spaces.html">
+              Hot Spots and Green Spaces
+            </a>
+          </h3>
+	  <p class="entry-meta">Course project · Spring 2025</p>
+
+          <p>
+            Compared tree canopy cover and summer land surface temperatures
+            across college campuses in the Philadelphia region.
+          </p>
+
+          <img
+            src="images/campus-canopy-comparison.png"
+            alt="Side-by-side regional maps showing tree canopy cover on the left and land surface temperature on the right."
+            loading="lazy"
+          >
+        </article>
+      </div>
+    </section>
+    <section id="writing" class="portfolio-section">
+      <h2>Publications and Writing</h2>
+
+      <article class="writing-entry">
+        <h3>
+          <a href="https://doi.org/10.1080/13549839.2026.2687409">
+            Unequal burdens: air quality, built environments, and asthma
+            prevalence in the Greater Philadelphia Metroplex
+          </a>
+        </h3>
+
+        <p class="entry-meta">
+          Qian He, Sean Olcese, and Mahbubur Meenar<br>
+          <cite>Local Environment</cite>, 2026
+        </p>
+
+        <p>
+          Examines relationships among air quality, land use, historical
+          redlining, and asthma prevalence across Greater Philadelphia.
+        </p>
+      </article>
+
+      <article class="writing-entry">
+        <h3>
+          <a href="https://doi.org/10.64628/AAI.phn5e4wme">
+            Philadelphia’s failing air quality hits hardest in neighborhoods
+            near industry and highways, where asthma rates soar
+          </a>
+        </h3>
+
+        <p class="entry-meta">
+          Qian He, Mahbubur Meenar, and Sean Olcese<br>
+          <cite>The Conversation</cite>, August 5, 2026
+        </p>
+
+        <p>
+          Explains the planning implications of research on air pollution,
+          industrial land, major roads, green space, and asthma disparities
+          in the Philadelphia region.
+        </p>
+      </article>
+
+      <article class="writing-entry">
+        <h3>
+          <a href="https://sjclimate.news/8982/essays/south-jersey-small-municipalities-facing-rising-seas-and-failing-defenses/">
+            South Jersey small municipalities facing rising seas and
+            failing defenses
+          </a>
+        </h3>
+
+        <p class="entry-meta">
+          Sean Olcese<br>
+          <cite>South Jersey Climate News</cite>, December 4, 2026
+        </p>
+
+        <p>
+          Draws on research interviews and field observations in Lower
+          Alloways Creek Township to examine aging flood defenses,
+          disrupted road access, and the capacity of small municipalities
+          to respond.
+        </p>
+      </article>
+    </section>
+
+    <section id="recognition" class="portfolio-section">
+      <h2>Honors and Recognition</h2>
+
+      <article class="recognition-entry">
+        <h3>APA New Jersey Student Planning Achievement Award</h3>
+        <p class="entry-meta">2026 · Team recognition</p>
+        <p>
+          Recognition for Rowan University's undergraduate planning studio.
+          I contributed as the lead GIS and data processing team member
+          and developed the ReVAMP property assessment model.
+        </p>
+      </article>
+
+      <article class="recognition-entry">
+        <h3>Commencement Speaker</h3>
+        <p class="entry-meta">Rowan University, 2026</p>
+        <p>
+          Represented the School of Earth and Environment at the College
+          of Science and Mathematics and School of Earth and Environment
+          commencement ceremony.
+        </p>
+      </article>
+
+      <article class="recognition-entry">
+        <h3>Second Place, Graduate Poster</h3>
+        <p class="entry-meta">Rowan Research Day, 2026</p>
+        <p>
+          Received second place recognition in the graduate poster category.
+        </p>
+      </article>
+
+      <article class="recognition-entry">
+        <h3>
+          APA New Jersey Outstanding Community Engagement and Education Award
+        </h3>
+        <p class="entry-meta">2025 · Team recognition</p>
+        <p>
+          Project recognition for Greening Camden. I contributed as a
+          member of the GIS research team.
+        </p>
+      </article>
+    </section>
+    <section id="presentations" class="portfolio-section">
+      <h2>Presentations</h2>
+
+            <div class="presentation-gallery">
+        <figure>
+          <img
+            src="images/hazards-workshop-presenting.jpeg"
+            alt="Sean Olcese presenting at the Natural Hazards Workshop."
+            loading="lazy"
+          >
+          <figcaption>
+            <strong>Natural Hazards Workshop</strong><br>
+	    Broomfield, CO<br>
+            June 2026
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="images/acsp-presenting.jpeg"
+            alt="Sean Olcese presenting at the Association of Collegiate Schools of Planning Conference."
+            loading="lazy"
+          >
+          <figcaption>
+            <strong>
+              Association of Collegiate Schools of Planning Conference
+            </strong><br>
+            Pittsburgh, PA<br>
+	    October 2026
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="images/agu-presenting.jpeg"
+            alt="Sean Olcese presenting at the American Geophysical Union Conference."
+            loading="lazy"
+          >
+          <figcaption>
+            <strong>American Geophysical Union Conference</strong><br>
+	    San Francisco, CA<br>
+            December 2026
+          </figcaption>
+        </figure>
+      </div>
+
+      <h3>Presentation history</h3>
+
+      <ul class="presentation-list">
+        <li>
+          <strong>American Geophysical Union Conference, 2026</strong><br>
+          Sea-Level Rise, Fiscal Vulnerability, and Local Preparedness:
+          Evidence from the Mid-Atlantic U.S.<br>
+          Poster presentation
+        </li>
+
+        <li>
+          <strong>
+            Association of Collegiate Schools of Planning Conference, 2026
+          </strong><br>
+          Sea Level Rise and Tax Base Vulnerability for New Jersey
+          and Maryland Coastal Municipalities<br>
+          Research in Motion presentation
+        </li>
+
+        <li>
+          <strong>Natural Hazards Workshop, 2026</strong><br>
+          Sea Level Rise and Tax Base Vulnerability for New Jersey
+          and Maryland Coastal Municipalities<br>
+          Poster presentation
+        </li>
+
+        <li>
+          <strong>
+            Rowan University College of Science and Mathematics and
+            School of Earth and Environment Research Day, 2026
+          </strong><br>
+          Sea Level Rise and Tax Base Vulnerability for New Jersey
+          and Maryland Coastal Municipalities<br>
+          Poster presentation
+        </li>
+
+        <li>
+          <strong>
+            New Jersey Coastal and Climate Resilience Conference, 2026
+          </strong><br>
+          Sea Level Rise and Tax Base Vulnerability:
+          A Parcel and Network Analysis for South Jersey<br>
+          Poster presentation
+        </li>
+
+        <li>
+          <strong>
+            Rowan University Graduate and Postdoctoral Research Day, 2026
+          </strong><br>
+          Sea Level Rise and Tax Base Vulnerability:
+          A Parcel and Network Analysis for South Jersey<br>
+          Poster presentation
+        </li>
+
+        <li>
+          <strong>
+            Association of Collegiate Schools of Planning Conference, 2025
+          </strong><br>
+          Unequal Burdens: Air Quality, Built Environments, and Asthma
+          Prevalence in the Greater Philadelphia Metroplex<br>
+          Research in Motion presentation
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
