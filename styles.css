@@ -1,0 +1,316 @@
+body {
+  margin: 0;
+  background-color: #f3f7f4;
+  color: #21332d;
+  font-family: Inter, system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+
+h1 {
+  margin: 0;
+  color: #17483b;
+  font-size: 2.75rem;
+  line-height: 1.15;
+}
+
+.project-map {
+  margin: 1.5rem 0;
+}
+
+.project-map img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.project-map figcaption {
+  margin-top: 0.5rem;
+}
+
+.project-page {
+  max-width: 60rem;
+}
+
+@media (min-width: 48rem) {
+  .project-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-areas: "text map";
+    gap: 2rem;
+    align-items: start;
+    margin-top: 1.5rem;
+  }
+
+  .project-text {
+    grid-area: text;
+  }
+
+  .project-text > section:first-child > h2 {
+    margin-top: 0;
+  }
+
+  .project-layout .project-map {
+    grid-area: map;
+    margin: 0;
+  }
+}
+
+.project-card {
+  max-width: 22rem;
+  padding: 1rem;
+  background-color: #fff;
+  border: 1px solid #cddbd3;
+  border-radius: 0.5rem;
+}
+
+.project-card h3 {
+  margin: 0;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-intro {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.home-portrait {
+  display: block;
+  width: 16rem;
+  max-width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.home-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.education-school {
+  margin-bottom: 0.125rem;
+}
+
+.education-location {
+  margin-top: 0;
+}
+
+@media (min-width: 42rem) {
+  .home-intro {
+    grid-template-columns: 16rem minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .home-background {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+.skills-strip {
+  margin-block: 1.75rem;
+  padding-block: 1rem;
+  border-block: 1px solid #cddbd3;
+}
+
+.skills-strip h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.skill-word {
+  display: block;
+  margin: 0;
+  color: #17483b;
+  font-family: "Archivo Black", "Arial Black", system-ui, sans-serif;
+  font-size: clamp(2rem, 7vw, 3.75rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.skill-detail {
+  margin: 0.5rem 0 0;
+  max-width: 38rem;
+}
+
+.skills-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skills-list li + li {
+  margin-top: 1rem;
+}
+
+.skills-list-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.skills-strip button {
+  margin-top: 0.75rem;
+  font: inherit;
+}
+
+.project-grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.project-grid .project-card {
+  max-width: none;
+  min-width: 0;
+}
+
+@media (min-width: 42rem) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.research-highlights {
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+}
+
+.research-highlights li {
+  padding: 1.25rem;
+  background-color: #fff;
+  border: 1px solid #cddbd3;
+  border-radius: 0.5rem;
+}
+
+.research-highlights strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #17483b;
+  font-family: "Archivo Black", "Arial Black", system-ui, sans-serif;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+@media (min-width: 42rem) {
+  .research-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.storymap-embed {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 30rem;
+  border: 1px solid #cddbd3;
+  border-radius: 0.5rem;
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-block: 1rem;
+}
+
+.portfolio-section {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #cddbd3;
+}
+
+.writing-entry + .writing-entry,
+.recognition-entry + .recognition-entry {
+  margin-top: 1.75rem;
+}
+
+.writing-entry h3,
+.recognition-entry h3 {
+  margin-bottom: 0.25rem;
+}
+
+.entry-meta {
+  margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+  color: #41594e;
+}
+
+.presentation-list {
+  padding-left: 1.25rem;
+}
+
+.presentation-list li + li {
+  margin-top: 1.25rem;
+}
+
+.skills-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.skills-grid h3 {
+  margin: 0 0 0.5rem;
+}
+
+.skills-grid ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+@media (min-width: 42rem) {
+  .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.presentation-gallery {
+  display: grid;
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.presentation-gallery figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.presentation-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background-color: #e4ece6;
+  border-radius: 0.5rem;
+}
+
+.presentation-gallery figcaption {
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 48rem) {
+  .presentation-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
